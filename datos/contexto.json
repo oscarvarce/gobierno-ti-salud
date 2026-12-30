@@ -1,0 +1,6 @@
+{
+  "institucion": "Clínica Ejemplo del Caribe (ficticia)",
+  "fecha_corte": "2026-12-30",
+  "dias_max_prueba_restauracion": 90,
+  "horas_objetivo_incidente": {"critica": 4, "alta": 8, "media": 24, "baja": 72}
+}

@@ -1,0 +1,10 @@
+id,activo,descripcion,prob_inherente,impacto_inherente,prob_residual,impacto_residual,controles,tratamiento,responsable,fecha_compromiso
+R01,A02,Secuestro de datos (ransomware) que deja sin historia clínica a la institución,4,5,2,5,8.7|8.13|8.8,mitigar,Líder de seguridad,2027-03-31
+R02,A01,Consulta de historias clínicas por personal sin necesidad asistencial,4,4,3,4,5.15|5.18|8.15,mitigar,Líder de seguridad,2027-02-28
+R03,A04,Laboratorio sin soporte del fabricante y con vulnerabilidades sin parche,4,4,4,4,8.8,mitigar,Líder de aplicaciones,
+R04,A03,Pérdida de imágenes diagnósticas por falla de almacenamiento,3,5,2,4,8.13,mitigar,Líder de infraestructura,2027-01-31
+R05,A07,Caída del enlace principal que interrumpe la operación,3,4,2,3,5.30,mitigar,Líder de infraestructura,2027-04-30
+R06,A06,Cuentas activas de personal retirado,4,4,3,3,5.16|5.18,mitigar,Líder de seguridad,2027-01-31
+R07,A08,Exposición de datos personales por una falla del portal de pacientes,3,5,2,5,8.28|5.34,mitigar,,2027-05-31
+R08,A05,Cambio no probado en el ERP que detiene la facturación,3,3,2,3,8.32,mitigar,Líder de desarrollo,2027-03-31
+R09,A09,Pérdida del historial de solicitudes de soporte,2,2,2,2,8.13,aceptar,Líder de soporte,

@@ -1,0 +1,10 @@
+id,nombre,tipo,criticidad,responsable,datos_sensibles,fin_soporte
+A01,Historia clínica electrónica (HIS),aplicacion,alta,Líder de aplicaciones,si,2029-06-30
+A02,Base de datos del HIS,base_de_datos,alta,Líder de infraestructura,si,2028-11-14
+A03,Imágenes diagnósticas (RIS/PACS),aplicacion,alta,Líder de aplicaciones,si,2027-12-31
+A04,Sistema de laboratorio clínico,aplicacion,alta,Líder de aplicaciones,si,2026-10-31
+A05,ERP administrativo y financiero,aplicacion,media,Líder de aplicaciones,no,2028-03-31
+A06,Directorio de usuarios,servicio,alta,Líder de seguridad,no,2029-01-09
+A07,Red y firewall de la sede principal,infraestructura,alta,Líder de infraestructura,no,2027-08-31
+A08,Portal de pacientes,aplicacion,media,Líder de desarrollo,si,2028-05-31
+A09,Mesa de ayuda,aplicacion,baja,Líder de soporte,no,2027-04-30

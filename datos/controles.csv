@@ -1,0 +1,20 @@
+id,tema,resumen,aplica,estado,justificacion,evidencia
+5.1,organizacional,Políticas de seguridad aprobadas y comunicadas,si,implementado,Base del sistema de gestión,Acta de aprobación 2026-02
+5.9,organizacional,Inventario de activos con responsable,si,implementado,Necesario para valorar riesgos,datos/activos.csv
+5.15,organizacional,Reglas para otorgar acceso según el rol,si,implementado,Protege la historia clínica,Matriz de roles v3
+5.16,organizacional,Ciclo de vida de las identidades,si,parcial,Hay cuentas de personal retirado,
+5.18,organizacional,Revisión periódica de permisos,si,parcial,Se revisa solo el HIS,
+5.19,organizacional,Seguridad en la relación con proveedores,si,planeado,Los sistemas clínicos dependen de terceros,
+5.24,organizacional,Preparación para atender incidentes,si,implementado,Respuesta ordenada y con responsables,Procedimiento IR-01
+5.27,organizacional,Aprender de los incidentes,si,parcial,No todos los cierres dejan lección,
+5.30,organizacional,Preparación de TI para la continuidad,si,parcial,Atención 24/7,
+5.34,organizacional,Privacidad y protección de datos personales,si,implementado,Los datos de salud son sensibles,Registro de tratamiento 2026
+6.3,personas,Formación y toma de conciencia,si,implementado,El correo es la vía de ataque más común,
+7.4,fisico,Vigilancia de las instalaciones,si,implementado,Protege el centro de datos,Contrato de vigilancia 2026
+8.7,tecnologico,Protección contra software malicioso,si,implementado,Riesgo R01,Consola antimalware 2026-12
+8.8,tecnologico,Gestión de vulnerabilidades técnicas,si,parcial,Riesgos R01 y R03,
+8.13,tecnologico,Copias de respaldo probadas,si,parcial,Riesgos R01 y R04,
+8.15,tecnologico,Registro de eventos,si,implementado,Trazabilidad de quién consulta,Bitácora central
+8.28,tecnologico,Desarrollo seguro de código,si,planeado,Hay desarrollo propio,
+8.30,tecnologico,Supervisión del desarrollo contratado,no,no_aplica,,
+8.32,tecnologico,Gestión de cambios,si,implementado,Riesgo R08,Actas del comité de cambios

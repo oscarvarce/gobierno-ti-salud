@@ -1,0 +1,7 @@
+activo,frecuencia,ultima_copia,ultima_prueba_restauracion,rto_objetivo_h,rto_medido_h
+A01,diaria,2026-12-29,2026-11-20,4,3.5
+A02,cada 4 horas,2026-12-30,2026-11-20,4,6
+A03,diaria,2026-12-29,2026-05-14,8,7
+A04,diaria,2026-12-29,,8,
+A05,diaria,2026-12-29,2026-10-18,24,10
+A06,diaria,2026-12-29,2026-12-05,2,1

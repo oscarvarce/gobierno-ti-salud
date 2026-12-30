@@ -1,0 +1,7 @@
+id,activo,severidad,apertura,cierre,causa,leccion
+I01,A01,alta,2026-10-03T07:10,2026-10-03T12:40,Espacio en disco agotado,Alerta al 80% de ocupación
+I02,A07,critica,2026-10-21T14:00,2026-10-21T17:15,Falla del proveedor de internet,Contratar segundo enlace
+I03,A04,critica,2026-11-08T02:30,2026-11-08T11:00,Servicio detenido tras un reinicio,
+I04,A09,baja,2026-11-15T09:00,2026-11-16T10:00,Error de configuración,Lista de verificación de cambios
+I05,A06,media,2026-12-02T08:00,2026-12-02T15:30,Certificado vencido,Calendario de vencimientos
+I06,A08,media,2026-12-28T10:00,,En análisis,
